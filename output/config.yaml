@@ -1,0 +1,9 @@
+database:
+  host: localhost
+  poolSize: 10
+  port: 5432
+feature:
+  enableLogin: true
+  enableSignup: true
+server:
+  port: 8081

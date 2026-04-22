@@ -1,0 +1,9 @@
+server:
+  port: 8081
+
+feature:
+  enableLogin: true
+
+database:
+  host: localhost
+  port: 5432
